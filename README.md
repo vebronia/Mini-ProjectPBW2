@@ -211,10 +211,3 @@ Project ini dibuat untuk:
 * Meningkatkan skill pengembangan web
 
 ---
-
-# 🙌 Penutup
-
-Terima kasih telah melihat project ini ✨
-Semoga dapat menjadi pembelajaran dan inspirasi dalam pengembangan web selanjutnya.
-
----
